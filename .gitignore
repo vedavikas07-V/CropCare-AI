@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite3
+.streamlit/secrets.toml
+.venv/
+venv/
+datasets/
+work/
+outputs/
